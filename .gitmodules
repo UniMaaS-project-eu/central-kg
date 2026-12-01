@@ -1,3 +1,6 @@
 [submodule "MSC-Ontology-RDF"]
 	path = MSC-Ontology-RDF
 	url = https://github.com/UniMaaS-project-eu/MSC-Ontology-RDF.git
+[submodule "catalog-API"]
+	path = catalog-API
+	url = https://github.com/UniMaaS-project-eu/catalog-API.git

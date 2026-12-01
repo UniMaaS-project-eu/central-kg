@@ -118,3 +118,12 @@ services:
     networks:
       - edc-network
 
+  catalog-api:
+      image: catalog-api
+      hostname: catalog-api
+      container_name: catalog-api
+      env_file: "./catalog-API/api.env"
+      ports:
+        - "8001:8001"
+      networks:
+        - edc-network
