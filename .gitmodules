@@ -4,3 +4,6 @@
 [submodule "catalog-API"]
 	path = catalog-API
 	url = https://github.com/UniMaaS-project-eu/catalog-API.git
+[submodule "centralKG_API"]
+	path = centralKG_API
+	url = https://github.com/UniMaaS-project-eu/central-kg-API.git

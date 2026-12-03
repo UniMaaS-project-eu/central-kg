@@ -187,3 +187,5 @@ pyrightconfig.json
 graphdb_centralKG/graphdb-data/
 
 postgres/postgres_data/
+
+*/**/__pycache__/**
